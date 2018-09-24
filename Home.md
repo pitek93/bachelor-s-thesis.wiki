@@ -1,4 +1,4 @@
-Welcome to the bachelor-s-thesis wiki!
+
 TEMAT: detekcja i KLASYFIKACJA góza mózgu z obrazów MRI 
 TEMAT zgłoszony: rozpoznawanie guza mózgu z obrazów MRI
 
