@@ -1,9 +1,11 @@
 
-TEMAT: detekcja i KLASYFIKACJA góza mózgu z obrazów MRI 
+TEMAT: detekcja i KLASYFIKACJA góza mózgu z obrazów MRI
+
 TEMAT zgłoszony: rozpoznawanie guza mózgu z obrazów MRI
 
 STATE OF THE ART ALGORITHMS:
 	Deep CNN
+
 DATASET: (brats 2013..)
 
 ZADANIA:
