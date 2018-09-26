@@ -7,6 +7,7 @@ STATE OF THE ART ALGORITHMS:
 	Deep CNN
 
 DATASET: (BraTS13)
+https://www.smir.ch/BRATS/Start2013
 
 ZADANIA:
 1)odtworzenie
