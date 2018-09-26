@@ -18,6 +18,10 @@ mind map
 
 libraries:
 
+Library for viewing 3D image data
+ITK is an open-source, cross-platform system that provides developers with an extensive suite of software tools for image analysis.
+provides developers with an extensive suite of software tools for image analysis
+
 simpleitk                 1.1rc2                   py36_0    simpleitk/label/dev
 conda install -c simpleitk simpleitk
 conda install -c simpleitk/label/dev simpleitk
