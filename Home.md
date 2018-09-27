@@ -1,10 +1,12 @@
 ### SUBJECT: 
 Detection and classification of brain tumor in MRI images  
+
   
 ### STATE OF THE ART ALGORITHMS:  
-	Deep CNN  
+Deep CNN  
 
-DATASET: (BraTS13)  
+
+### DATASET: (BraTS13)  
 https://www.smir.ch/BRATS/Start2013  
   
 ZADANIA:  
