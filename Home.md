@@ -1,4 +1,4 @@
-### SUBJECT: 
+### SUBJECT:
 Detection and classification of brain tumor in MRI images  
   
   
