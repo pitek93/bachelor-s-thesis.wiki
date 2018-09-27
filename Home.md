@@ -6,8 +6,8 @@ Detection and classification of brain tumor in MRI images
 Deep CNN  
   
 
-### DATASET: (BraTS13)  
-https://www.smir.ch/BRATS/Start2013  
+### DATASET:  
+(BraTS13) https://www.smir.ch/BRATS/Start2013  
   
   
 ### TASKS:  
