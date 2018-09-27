@@ -13,13 +13,15 @@ Deep CNN
 3)mind map  
 
 ### LIBRARIES:  
+simpleitk                 1.1rc2                   py36_0    simpleitk/label/dev  
+conda install -c simpleitk simpleitk  
+conda install -c simpleitk/label/dev simpleitk 
 Library for viewing 3D image data  
 ITK is an open-source, cross-platform system that provides developers with an extensive suite of software tools for image analysis.  
 provides developers with an extensive suite of software tools for image analysis  
-
-simpleitk                 1.1rc2                   py36_0    simpleitk/label/dev  
-conda install -c simpleitk simpleitk  
-conda install -c simpleitk/label/dev simpleitk  
+  
+keras                     2.2.2
+Keras is a high-level neural networks API, written in Python and capable of running on top of TensorFlow, CNTK, or Theano. It was developed with a focus on enabling fast experimentation. Being able to go from idea to result with the least possible delay is key to doing good research.
 
 ### GIT SCRIPT:
 git clone https://github.com/pitek93/bachelor-s-thesis  
