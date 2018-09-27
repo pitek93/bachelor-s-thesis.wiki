@@ -8,7 +8,7 @@ Deep CNN
 (BraTS13) https://www.smir.ch/BRATS/Start2013  
   
 ### TASKS:  
-1)reconstruction of paper https://arxiv.org/pdf/1505.03540.pdf
+1)reconstruction of paper https://arxiv.org/pdf/1505.03540.pdf  
 2)dice, sens rock, auts, psnr, f-measure, precision recall.. page 15  
 3)mind map  
 
