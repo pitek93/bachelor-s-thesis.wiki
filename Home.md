@@ -1,16 +1,17 @@
 ### SUBJECT: 
 Detection and classification of brain tumor in MRI images  
-
+  
   
 ### STATE OF THE ART ALGORITHMS:  
 Deep CNN  
-
+  
 
 ### DATASET: (BraTS13)  
 https://www.smir.ch/BRATS/Start2013  
   
-ZADANIA:  
-1)odtworzenie  
+  
+### TASKS:  
+1)reconstruction  
 2)  
 3)miary porownawcze dice, sens rock, auts, psnr, klasyfikacja f-measure, precision recall.. str 15  
 mind map  
