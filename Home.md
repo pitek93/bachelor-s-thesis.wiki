@@ -11,15 +11,12 @@ Deep CNN
   
   
 ### TASKS:  
-1)reconstruction  
-2)  
-3)miary porownawcze dice, sens rock, auts, psnr, klasyfikacja f-measure, precision recall.. str 15  
-mind map  
+1)reconstruction of paper https://arxiv.org/pdf/1505.03540.pdf
+2)dice, sens rock, auts, psnr, f-measure, precision recall.. page 15  
+3)mind map  
 
 
-
-libraries:  
-
+### LIBRARIES:  
 Library for viewing 3D image data  
 ITK is an open-source, cross-platform system that provides developers with an extensive suite of software tools for image analysis.  
 provides developers with an extensive suite of software tools for image analysis  
@@ -28,7 +25,7 @@ simpleitk                 1.1rc2                   py36_0    simpleitk/label/dev
 conda install -c simpleitk simpleitk  
 conda install -c simpleitk/label/dev simpleitk  
 
-
+### GIT SCRIPT:
 git clone https://github.com/pitek93/bachelor-s-thesis  
 ls  
 cd bachelor-s-thesis/  
