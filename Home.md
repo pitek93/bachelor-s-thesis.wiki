@@ -26,17 +26,17 @@ conda install -c simpleitk simpleitk
 conda install -c simpleitk/label/dev simpleitk  
 
 
-git clone https://github.com/pitek93/bachelor-s-thesis
-ls
-cd bachelor-s-thesis/
-ls
-git status
-touch test/txt
-touch test.txt
-vim test.txt 
-git add .
-ls -la
-git status
-git commit -m "test"
-git push origin master
+git clone https://github.com/pitek93/bachelor-s-thesis  
+ls  
+cd bachelor-s-thesis/  
+ls  
+git status  
+touch test/txt  
+touch test.txt  
+vim test.txt  
+git add .  
+ls -la  
+git status  
+git commit -m "test"  
+git push origin master  
 
