@@ -7,7 +7,7 @@ Deep CNN
 ### DATASET:  
 (BraTS13) https://www.smir.ch/BRATS/Start2013  
 Each patient's got image made in 4 modalities
--T1,T1-C,T2, FLAIR + ground truth label
+-T1, T1-C, T2, FLAIR + ground truth label
 Patient data:  
 High grade (20 patients)  
 Low grade (10 patients)  
