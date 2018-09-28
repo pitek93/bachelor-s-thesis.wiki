@@ -16,7 +16,7 @@ Synthetic data (SMIR):
 High grade (25 patients)  
 Low grade (25 patients)  
   
-Dimension of images:
+Dimension of images:  
 High grade (176, 261, 160)  
 Low grade (176, 196, 216)  
   
